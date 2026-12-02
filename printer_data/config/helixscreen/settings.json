@@ -346,25 +346,27 @@
             "fan_generic exhaust"
           ],
           "filament_sensors": [
-            "filament_switch_sensor extruder_sensor",
-            "filament_switch_sensor filament_tension_sensor"
+            "filament_switch_sensor extruder",
+            "filament_switch_sensor encoder",
+            "filament_switch_sensor filament_tension"
           ],
           "heaters": [
             "heater_bed",
             "extruder"
           ],
           "leds": [
+            "neopixel _unit0_leds",
             "neopixel sb_leds",
-            "neopixel mmu_leds",
             "output_pin caselight"
           ],
           "sensors": [
+            "temperature_sensor _unit0_mcu",
             "temperature_sensor EBBCan",
             "temperature_sensor chamber",
             "temperature_sensor MCU",
             "temperature_sensor SoC"
           ],
-          "timestamp": "2026-11-29T17:51:16Z"
+          "timestamp": "2026-12-02T20:43:44Z"
         },
         "optional": [
           "fan_generic exhuast",
