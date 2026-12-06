@@ -51,14 +51,6 @@
     "entries": [
       {
         "phases": {
-          "BED_MESH": 159
-        },
-        "temp_bucket": 2,
-        "timestamp": 1787012823,
-        "total": 228
-      },
-      {
-        "phases": {
           "BED_MESH": 223
         },
         "temp_bucket": 2,
@@ -187,6 +179,16 @@
         "timestamp": 1795285200,
         "total": 2502,
         "window": 1
+      },
+      {
+        "heating": 675,
+        "phases": {
+          "SOAKING": 956
+        },
+        "temp_bucket": 1,
+        "timestamp": 1796524426,
+        "total": 1712,
+        "window": 1
       }
     ]
   },
@@ -196,7 +198,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"Connector - nose left_ABS_8h4m.gcode\",\"job_id\":\"0001F9\",\"object_height\":28.0,\"start_time\":1795282697.9974427}"
+        "last_occupied": "{\"filename\":\"Voron 2.4 Bed Stops_ABS_1h8m.gcode\",\"job_id\":\"0001FA\",\"object_height\":20.05,\"start_time\":1796522714.0304775}",
+        "outlines": "{\"filename\":\"Voron 2.4 Bed Stops_ABS_1h8m.gcode\",\"objects\":[[[157.4,175.0],[159.4,171.2],[162.3,166.2],[163.2,165.0],[186.8,165.0],[187.7,166.2],[191.5,172.9],[192.6,175.0],[186.8,185.0],[163.2,185.0],[157.4,175.0]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -423,20 +426,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 1.1983333333334265
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 1.1983333333334265
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 0.0
+            "used_h": 1.1983333333334265
           }
         },
-        "total_h": 0.0
+        "total_h": 1.1983333333334265
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.68.217",
@@ -592,10 +595,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.3291339576244354
+        "heat_rate": 0.21555085480213165
       },
       "heater_bed": {
-        "heat_rate": 7.627832412719727
+        "heat_rate": 7.568039894104004
       }
     }
   },
