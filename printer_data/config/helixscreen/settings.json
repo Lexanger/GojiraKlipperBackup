@@ -378,7 +378,7 @@
             "temperature_sensor MCU",
             "temperature_sensor SoC"
           ],
-          "timestamp": "2026-12-13T14:38:31Z"
+          "timestamp": "2026-12-14T15:49:56Z"
         },
         "optional": [
           "fan_generic exhuast",
