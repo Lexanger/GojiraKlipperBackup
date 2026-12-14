@@ -56,15 +56,6 @@
     "entries": [
       {
         "phases": {
-          "BED_MESH": 322
-        },
-        "temp_bucket": 2,
-        "timestamp": 1794851442,
-        "total": 1553,
-        "window": 1
-      },
-      {
-        "phases": {
           "BED_MESH": 80,
           "HOMING": 11,
           "QGL": 328
@@ -198,6 +189,16 @@
         "temp_bucket": 1,
         "timestamp": 1797266503,
         "total": 2228,
+        "window": 1
+      },
+      {
+        "heating": 17,
+        "phases": {
+          "HOMING": 111
+        },
+        "temp_bucket": 2,
+        "timestamp": 1797268106,
+        "total": 145,
         "window": 1
       }
     ]
@@ -605,7 +606,7 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.2000313103199005
+        "heat_rate": 0.24336212873458862
       },
       "heater_bed": {
         "heat_rate": 7.8601155281066895
