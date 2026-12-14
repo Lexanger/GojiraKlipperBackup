@@ -207,7 +207,7 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"1f-drawer-m-4_ABS_13h45m.gcode\",\"job_id\":\"0001FF\",\"object_height\":37.45,\"start_time\":1797173184.3924997}",
+        "last_occupied": "{\"filename\":\"1f-drawer-m-4_ABS_13h45m.gcode\",\"job_id\":\"000200\",\"object_height\":37.45,\"start_time\":1797176957.8112547}",
         "outlines": "{\"filename\":\"1f-drawer-m-4_ABS_13h45m.gcode\",\"objects\":[[[63.3,85.6],[63.5,84.3],[64.3,83.1],[65.5,82.4],[66.8,82.1],[283.2,82.1],[284.5,82.3],[285.4,82.9],[286.3,84.0],[286.7,85.6],[286.7,267.9],[63.3,267.9],[63.3,85.6]]]}"
       },
       "default_macros": {
@@ -435,20 +435,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 44.664999999910975
+            "used_h": 44.88138888879782
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 44.664999999910975
+            "used_h": 44.88138888879782
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 44.664999999910975
+            "used_h": 44.88138888879782
           }
         },
-        "total_h": 44.664999999910975
+        "total_h": 44.88138888879782
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.68.217",
