@@ -216,7 +216,7 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"XL4-1F-Drawer_ABS_6h2m.gcode\",\"job_id\":\"00020C\",\"object_height\":10.05,\"start_time\":1798234448.0166712}",
+        "last_occupied": "{\"filename\":\"XL4-1F-Drawer_ABS_6h2m.gcode\",\"job_id\":\"00020D\",\"object_height\":10.05,\"start_time\":1798236039.263173}",
         "outlines": "{\"filename\":\"XL4-1F-Drawer_ABS_6h2m.gcode\",\"objects\":[[[14.4,14.4],[335.6,14.4],[335.6,335.6],[14.4,335.6]]]}"
       },
       "default_macros": {
@@ -444,20 +444,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 121.32666666732065
+            "used_h": 121.67916666732634
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 121.32666666732065
+            "used_h": 121.67916666732634
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 121.32666666732065
+            "used_h": 121.67916666732634
           }
         },
-        "total_h": 121.32666666732065
+        "total_h": 121.67916666732634
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.68.217",
@@ -613,10 +613,10 @@
   "thermal": {
     "rates": {
       "extruder": {
-        "heat_rate": 0.23849357664585114
+        "heat_rate": 0.2582053244113922
       },
       "heater_bed": {
-        "heat_rate": 3.42292857170105
+        "heat_rate": 3.3874895572662354
       }
     }
   },
