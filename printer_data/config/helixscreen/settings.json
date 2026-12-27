@@ -462,6 +462,9 @@
       "moonraker_api_key": false,
       "moonraker_host": "192.168.68.217",
       "moonraker_port": 7125,
+      "motion": {
+        "layout": 3
+      },
       "panel_widgets": {
         "home": {
           "grid": "12x8",
