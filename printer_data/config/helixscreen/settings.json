@@ -218,8 +218,8 @@
         "toolhead_style": 5
       },
       "bed_occupancy": {
-        "last_occupied": "{\"filename\":\"XL4-1F-Drawer_ABS_6h2m.gcode\",\"job_id\":\"00020F\",\"object_height\":10.05,\"start_time\":1798382366.357222}",
-        "outlines": "{\"filename\":\"XL4-1F-Drawer_ABS_6h2m.gcode\",\"objects\":[[[14.4,14.4],[335.6,14.4],[335.6,335.6],[14.4,335.6]]]}"
+        "last_occupied": "{\"filename\":\"XL4-1F-Drawer_ABS_1d3h17m.gcode\",\"job_id\":\"000210\",\"object_height\":185.85,\"start_time\":1798561380.0378726}",
+        "outlines": "{\"filename\":\"XL4-1F-Drawer_ABS_1d3h17m.gcode\",\"objects\":[[[29.6,55.7],[29.6,53.3],[53.3,29.6],[56.1,29.6],[320.4,293.9],[320.4,296.7],[296.7,320.4],[293.9,320.4],[29.6,56.1],[29.6,55.7]]]}"
       },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
@@ -446,20 +446,20 @@
           "filter": {
             "interval_h": 200,
             "notified": false,
-            "used_h": 156.31222222199256
+            "used_h": 156.35722222199098
           },
           "nozzle": {
             "interval_h": 500,
             "notified": false,
-            "used_h": 156.31222222199256
+            "used_h": 156.35722222199098
           },
           "rails": {
             "interval_h": 300,
             "notified": false,
-            "used_h": 156.31222222199256
+            "used_h": 156.35722222199098
           }
         },
-        "total_h": 156.31222222199256
+        "total_h": 156.35722222199098
       },
       "moonraker_api_key": false,
       "moonraker_host": "192.168.68.217",
